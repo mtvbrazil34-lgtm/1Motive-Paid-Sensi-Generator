@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 OneMotive Sensi Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- VIDEO BACKGROUND -->
+<video autoplay muted loop id="animeBg">
+  <source src="anime4k.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<!-- GENERATOR CONTAINER -->
+<div class="container slideUp">
+
+  <h1 class="fadeIn">🔥 OneMotive Sensi Generator</h1>
+
+  <label><b>Select Device Brand:</b></label><br>
+  <select id="type">
+    <option value="iphone">iPhone</option>
+    <option value="samsung">Samsung (All Models)</option>
+    <option value="xiaomi">Xiaomi / Redmi / Poco</option>
+    <option value="oppo">Oppo / Realme / Vivo</option>
+    <option value="tecno">Tecno / Infinix</option>
+    <option value="pixel">Google Pixel</option>
+    <option value="zte">ZTE / Nubia</option>
+    <option value="tablet">Tablet / iPad</option>
+    <option value="pc">PC (Emulator)</option>
+  </select>
+
+  <label><b>Select Play Style:</b></label><br>
+  <select id="playstyle">
+    <option value="freestyle">Freestyle Player</option>
+    <option value="onetap">One-Tap Player</option>
+    <option value="ranked">Ranked Player</option>
+    <option value="sniper">Sniper Player</option>
+    <option value="guild">Guild War Player</option>
+  </select>
+
+  <label><b>Sensitivity Preference:</b></label><br>
+  <select id="pref">
+    <option value="low">Low Sensitivity</option>
+    <option value="mid">Balanced</option>
+    <option value="high">High Sensitivity</option>
+  </select>
+
+  <button onclick="generate()">⚡ Generate Sensitivity</button>
+  <div id="loading">⚡ Calculating Sensitivity...</div>
+
+  <div class="results">
+    <p id="extraResult"></p>
+    <p id="generalResult"></p>
+    <p id="redDotResult"></p>
+    <p id="twoXResult"></p>
+    <p id="fourXResult"></p>
+    <p id="fireResult"></p>
+  </div>
+
+  <!-- PC TWEAKS -->
+  <div id="pcSection" style="display:none;">
+    <h3>💻 PC Tweaks:</h3>
+    <p id="pcTweaks"></p>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <img src="https://upload.wikimedia.org/wikipedia/en/9/9c/Garena_Free_Fire_logo.svg" alt="Free Fire Logo">
+  <p>© 2026 OneMotive Sensi Tool | DM for Premium Access 🔒</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
